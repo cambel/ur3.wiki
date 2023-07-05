@@ -30,7 +30,7 @@
    cd ~/ros_ws/src/gazebo_ros_link_attacher
    git checkout melodic-devel
    cd ~/ros_ws/src/robotiq
-   git fetch origin && git checkout melodic-devel"
+   git fetch origin && git checkout melodic-devel
   ```
 
 **for ROS Noetic only**
@@ -38,7 +38,7 @@
    cd ~/ros_ws/src/gazebo_ros_link_attacher
    git checkout melodic-devel
    cd ~/ros_ws/src/robotiq
-   git fetch origin && git checkout noetic-devel"
+   git fetch origin && git checkout noetic-devel
   ```
 
 **Build using catkin build**
