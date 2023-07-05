@@ -15,7 +15,7 @@
  git clone -b calibration_devel https://github.com/fmauch/universal_robot.git universal_robot
 ```
 
-**Install ros dependencies (For Melodic, just replace `noetic` with `melodic` in the commands below**
+**Install ros dependencies (For Melodic, just replace `noetic` with `melodic` in the commands below)**
   ```
    cd ~/ros_ws
    rosinstall ~/ros_ws/src /opt/ros/noetic src/ros_ur3/dependencies.rosinstall
