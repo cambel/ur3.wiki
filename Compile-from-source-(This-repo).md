@@ -15,14 +15,14 @@
  git clone -b calibration_devel https://github.com/fmauch/universal_robot.git universal_robot
 ```
 
-**Install ros dependencies**
+**Install ros dependencies (For Melodic, just replace `noetic` with `melodic` in the commands below**
   ```
    cd ~/ros_ws
-   rosinstall ~/ros_ws/src /opt/ros/kinetic src/ur3/dependencies.rosinstall
+   rosinstall ~/ros_ws/src /opt/ros/noetic src/ros_ur3/dependencies.rosinstall
    sudo apt-get update
    rosdep fix-permissions
    rosdep update
-   rosdep install --from-paths src --ignore-src --rosdistro=kinetic -y
+   rosdep install --from-paths src --ignore-src --rosdistro=noetic -y
   ```
 
 **for ROS Melodic only**
@@ -31,6 +31,14 @@
    git checkout melodic-devel
    cd ~/ros_ws/src/robotiq
    git fetch origin && git checkout melodic-devel"
+  ```
+
+**for ROS Noetic only**
+  ```
+   cd ~/ros_ws/src/gazebo_ros_link_attacher
+   git checkout melodic-devel
+   cd ~/ros_ws/src/robotiq
+   git fetch origin && git checkout noetic-devel"
   ```
 
 **Build using catkin build**
