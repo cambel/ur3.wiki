@@ -47,6 +47,6 @@ docker-compose -f docker/docker-compose.yml build
 ```
 **Execute this same script to access the same container from any new terminal**
 ```
-docker-compose -f docker/docker-compose.yml up
+bash docker/launch_container.sh
 ```
 
