@@ -1,15 +1,15 @@
-
-**This will assume that you already have a catkin workspace 'ros_ws'. Go to the source directory of the workspace**
+## Setting up ROS workspace
+This will assume that you already have a catkin workspace 'ros_ws'. Go to the source directory of the workspace
   ```
    cd ~/ros_ws/src
   ```
 
-**Clone this repo and the dependencies**
+Clone this repo
   ```
    git clone https://github.com/cambel/ur3 ros_ur3
   ```
 
-**Install ROS dependencies**
+## Installing dependencies
   ```
    cd ~/ros_ws
    rosinstall ~/ros_ws/src /opt/ros/noetic src/ros_ur3/dependencies.rosinstall
@@ -19,14 +19,16 @@
    rosdep install --from-paths src --ignore-src --rosdistro=noetic -y
   ```
 
-**Build using catkin build**
+## Building workspace
+Build using `catkin build`
   ```
    cd ~/ros_ws/
    catkin clean
    catkin build
   ```
 
-**Additionally install the `ur_ikfast` library**
+## Additional python dependencies
+Optionally, install the `ur_ikfast` library
 ```
  git clone https://github.com/cambel/ur_ikfast.git
  cd ur_ikfast
